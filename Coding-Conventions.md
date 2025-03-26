@@ -1,4 +1,4 @@
-See: https://root.cern/contribute/coding_conventions/
+See https://root.cern/contribute/coding_conventions/
 
 # Naming conventions
 
