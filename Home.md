@@ -3,18 +3,18 @@ Her you will find all the information you need to contribute to the project, div
 
 * [[The ROOT Project]]
 * [[Coding Conventions]]
-* Style conventions, 
-    * `clang-format`
-    * `ruff`
-* How to open an issue
-* How to open a PR
-    * labels
-    * projects
-    * commit message formatting
-* How to update the docs
-    * How to run doxygen
-    * How to write docs
-* How to write tests
-    * Testing frameworks, test drivers
-    * How to build roottest
-    * Conventions
+* [[Style conventions]] 
+    * [[`clang-format`]]
+    * [[`ruff`]]
+* [[How to open an issue]]
+* [[How to open a PR]]
+    * [[labels]]
+    * [[projects]]
+    * [[commit message formatting]]
+* [[How to update the docs]]
+    * [[How to run doxygen]]
+    * [[How to write docs]]
+* [[How to write tests]]
+    * [[Testing frameworks, test drivers]]
+    * [[How to build roottest]]
+    * [[Conventions]]
