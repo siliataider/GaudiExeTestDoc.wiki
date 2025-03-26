@@ -2,7 +2,7 @@ Welcome to the ROOT wiki!
 Her you will find all the information you need to contribute to the project, divided into the following sections:
 
 * [[The ROOT Project]]
-* Coding conventions
+* [[Coding Conventions]]
 * Style conventions, 
     * `clang-format`
     * `ruff`
