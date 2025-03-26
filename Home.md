@@ -1,7 +1,7 @@
 Welcome to the ROOT wiki!
 Her you will find all the information you need to contribute to the project, divided into the following sections:
 
-* The root project
+* [The ROOT Project](The ROOT Project)
 * Coding conventions
 * Style conventions, 
     * `clang-format`
