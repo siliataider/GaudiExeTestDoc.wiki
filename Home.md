@@ -17,4 +17,5 @@ Her you will find all the information you need to contribute to the project, div
 * [[Writing Tests]]
     * [[Testing frameworks, test drivers]]
     * [[How to build roottest]]
+    * [[How to run tests]]
     * [[Conventions]]
