@@ -1,1 +1,1 @@
-This is a test sidebar, not sure what to put here
+This is a draft sidebar, pas trop sûre quoi mettre ici
