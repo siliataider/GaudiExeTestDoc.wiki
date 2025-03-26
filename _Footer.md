@@ -1,1 +1,1 @@
-This is a draft
+This is a draft footer, pas trop sûre quoi mettre ici
